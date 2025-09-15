@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Brenda Luiza">
+    <meta name="description" content="Explicação sobre pré história">
+    <link rel="stylesheet" href="index.js">
+    <link rel="stylesheet" href="style.css">
+    <link rel= "icon" href="favicon/favicon.ico" type="image/x-icon">
+    <title>Criar resumo</title>
+</head>
+<body>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+  <header>
+    <h1>A pré história</h1>
+     <hr>
+  </header>
+  <main>
+    <nav  class="menu">
+      <ul>
+        <h2>Tópicos relevantes</h2>
+        <li><a href="index.html">O que foi</a></li>
+        <li><a href="contx.hist.html">contexto-histórico</a></li>
+        <li><a href="grupos_envolvidos.html">Grupos envolvidos</a></li>
+        <li><a id="tamanho_padding" href="fatores_motivacao.html">Fatores de motivação</a></li>
+        <li><a href="características.html">Características</a></li>
+        <li><a href="consequencias.html">Consequências</a></li>
+        <li><a href="fontes_historicas.html">Fontes históricas</a></li>
+        <li><a href="recomendações.html">Recomendações</a></li>
+        <li><a href="criar_resumo.html">Criar resumo</a></li>
+        </ul>
+    </nav>
+    <div class="texto_principal">
+      <h3 class="titulo-principal">Criar resumo</h3>
+      <textarea id="noteInput" placeholder="Digite seu resumo aqui..."></textarea>
+        <br>
+        <div id="alinhar_direita">
+            <button onclick="saveNote()">Salvar resumo</button>
+        </div>
+    </div>
+    <script>
+        function saveNote() {
+            const noteInput = document.getElementById('noteInput');
+            const noteText = noteInput.value.trim();
+
+            if (noteText !== "") {
+                const li = document.createElement('li');
+                li.textContent = noteText;
+                notesList.appendChild(li);
+                noteInput.value = ""; 
+            } else {
+                alert('Digite algo antes de salvar!');
+            }
+        }
+    </script>
+</body>
+</html>
